@@ -1,0 +1,13 @@
+pipeline:
+  rules_dir: "./rules"
+  samples_dir: "./samples"
+  fail_on_missing_mitre: true
+
+enrichment:
+  enabled: true
+  threat_intel_provider: "mock-provider"
+  geoip_enabled: true
+
+logging:
+  level: "INFO"
+  format: "json"
